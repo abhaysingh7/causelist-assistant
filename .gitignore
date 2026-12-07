@@ -1,0 +1,8 @@
+.env
+data/
+__pycache__/
+.venv/
+.DS_Store
+# Court material stays out of the repo until the team confirms it may be shared.
+*.pdf
+dhc_sample*.txt
